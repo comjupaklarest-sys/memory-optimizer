@@ -1,0 +1,19 @@
+{
+  "name": "memory-optimizer",
+  "version": "1.0.0",
+  "description": "自动配置 OpenClaw 记忆系统，基于社区最佳实践",
+  "main": "scripts/optimize.sh",
+  "scripts": {
+    "install": "chmod +x scripts/optimize.sh",
+    "run": "./scripts/optimize.sh",
+    "rollback": "./scripts/optimize.sh --rollback"
+  },
+  "keywords": [
+    "memory",
+    "optimizer",
+    "configuration",
+    "automation"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT"
+}
